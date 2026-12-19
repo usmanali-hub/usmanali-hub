@@ -60,7 +60,7 @@
         <li><b>Location & Status</b>: Islamabad, Pakistan · Open to Remote (Global).</li>
         <li><b>Startup Impact</b>: Architecting AI development for ReplyPops; designed the core AI automation layer cutting manual workflow steps by over <b>70%</b> across 100+ stress-tested scenarios.</li>
         <li><b>Forward Deployed Engineering</b>: Shipped production AI automation solutions for 5+ clients at XEN Groups, reducing manual processing time by an average of <b>60%</b> per workflow with 99%+ uptime.</li>
-        <li><b>RAG & Latency Engineering</b>: Built RAG pipelines with FAISS, Chroma, and Pinecone improving retrieval accuracy by <b>35%+</b>; achieved sub-500ms inference latency through optimized API integrations.</li>
+        <li><b>RAG & Evaluation Engineering</b>: Built a hybrid RAG toolkit with a 50-question evaluation harness (paraphrase recall@3 <b>0.875</b>, failure modes documented); retrieval-only p95 latency <b>7.31 ms</b> at 4,000 chunks, measured in-process.</li>
         <li><b>Academic Honors</b>: BS in Artificial Intelligence @ HITEC University · <b>Winner, Code Battle 2.0</b> (InnoNerds Hackathon) · <b>Hackathon Winner</b> (HITEC University).</li>
       </ul>
     </td>
@@ -152,7 +152,7 @@
       <ul>
         <li>Hybrid sparse (BM25) + dense vector search retrieval pipeline.</li>
         <li>50-question empirical evaluation with Recall@k, MRR, and bootstrap confidence intervals.</li>
-        <li>Rigorous comparison between embedding models and retrieval strategies.</li>
+        <li>Measured comparison of BM25, dense, and hybrid retrieval, with failure modes documented.</li>
       </ul>
       <a href="https://github.com/usmanali-hub/rag-knowledge-assistant"><b>Explore Repository →</b></a>
     </td>
@@ -176,9 +176,43 @@
       <ul>
         <li>Automated prompt regression testing and output consistency evaluation.</li>
         <li>Latency profiling, cost-per-call tracking, and structured output assertions.</li>
-        <li>Comparative scoring across multiple proprietary and open-weights model families.</li>
+        <li>Deterministic offline provider for CI, with Anthropic and OpenAI-compatible API support.</li>
       </ul>
       <a href="https://github.com/usmanali-hub/llm-playground-evals"><b>Explore Repository →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h4><a href="https://github.com/usmanali-hub/ai-agent-toolkit">ai-agent-toolkit</a></h4>
+      <img src="https://img.shields.io/badge/Agents-ReAct%20Loop-blue?style=flat-square" />
+      <img src="https://img.shields.io/badge/Python-From%20Scratch-green?style=flat-square" />
+      <p><b>LLM Agent Loop Built From Scratch</b></p>
+      <ul>
+        <li>ReAct plan/act/observe loop and tool interface in plain Python, no agent framework underneath.</li>
+        <li>Visible mechanics: prompt format, parser, tool dispatch, and failure handling for unknown tools and unparsable replies.</li>
+        <li>Tested end to end, readable in minutes.</li>
+      </ul>
+      <a href="https://github.com/usmanali-hub/ai-agent-toolkit"><b>Explore Repository →</b></a>
+    </td>
+    <td width="33%" valign="top">
+      <h4>What I am building now</h4>
+      <p><b>Production LLM systems with measured quality</b></p>
+      <ul>
+        <li>RAG with real embedding models and larger-corpus evaluation.</li>
+        <li>Agent systems with guardrails, cost ceilings, and regression-gated evals.</li>
+        <li>Client automation that saves measurable time, every week.</li>
+      </ul>
+      <a href="https://usmanali-hub.github.io/Ai-portfolio/"><b>See the portfolio →</b></a>
+    </td>
+    <td width="33%" valign="top">
+      <h4>Work with me</h4>
+      <p><b>Open to remote AI roles</b></p>
+      <ul>
+        <li>Based in Islamabad, Pakistan. I work US hours.</li>
+        <li>AI Engineer, Forward Deployed Engineer, and AI Automation roles.</li>
+        <li>Fastest contact: work.usmanali@gmail.com</li>
+      </ul>
+      <a href="https://www.linkedin.com/in/usman-ali-ai-engineer/"><b>Connect on LinkedIn →</b></a>
     </td>
   </tr>
 </table>
@@ -271,7 +305,7 @@
 ### Professional Experience
 
 ```markdown
-├── Co-Founder & CTO — ReplyPops (May 2026 – Present)
+├── Co-Founder & CTO — ReplyPops (Sep 2026 – Present; beta QA from May 2026)
 │   ├── Leading AI development for cloud multi-streaming and social automation platform.
 │   ├── Designed & shipped core AI automation layer, cutting manual workflow steps by >70%.
 │   └── Directed pre-launch QA across 100+ test scenarios, resolving 30+ critical edge cases.
@@ -282,7 +316,7 @@
 │   ├── Engineered multi-step LLM agent pipelines eliminating repetitive operational workflows.
 │   └── Maintained 99%+ uptime across all deployed customer-facing automation services.
 │
-├── Data Analysis & Research Intern — EcoServants® (Aug 2025 – Dec 2025 · Remote)
+├── Data Analysis & Research Intern — EcoServants® (Aug 2025 – Dec 2025 · Remote, USA)
 │   ├── Queried, cleaned, and managed environmental datasets using SQL.
 │   ├── Developed web-based dashboards (JavaScript, PHP) and proprietary Community Site Report system.
 │   └── Implemented geospatial logic to support field-data mapping and location environmental metrics.
