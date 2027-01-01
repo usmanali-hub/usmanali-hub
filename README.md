@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:14532d,100:22c55e&height=240&section=header&text=Usman%20Ali&fontSize=68&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20%7C%20Agents%2C%20RAG%2C%20Evals&descAlignY=56&descSize=22" alt="Usman Ali" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:14532d,100:22c55e&height=240&section=header&text=Usman%20Ali&fontSize=68&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=AI%20Engineer%20%7C%20Agents%2C%20RAG%2C%20Evals&descAlignY=56&descSize=22" alt="Usman Ali" width="100%" />
 
 <a href="https://usmanali-hub.github.io/Ai-portfolio/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=22C55E&center=true&vCenter=true&width=760&lines=I+build+AI+agents+and+test+them+before+release;AgentBench+caught+drift+97.5%25+to+72.5%25+in+CI;ShopperOS+checks+the+real+cart+before+saying+done;Every+project+below+comes+from+my+real+repos;Remote+from+Islamabad%2C+working+US+hours" alt="What I build" /></a>
 
@@ -36,13 +36,31 @@ My main work is simple: an agent should not say done until the real result is ch
 | **qdrantrag** | Production RAG on Qdrant with latency numbers. Recall@5 **0.950** on its test set. |
 | **guardkit** | Input and output guardrails with test cases. F1 **0.892** on its test set. |
 
+## GitHub activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=usmanali-hub&show_icons=true&theme=tokyonight&hide_border=true&count_private=false&include_all_commits=true" alt="GitHub stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=usmanali-hub&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=usmanali-hub&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=usmanali-hub&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20activity" alt="Contribution activity graph" width="100%" />
+
+</div>
+
+
 ## Projects
 
 Name and website up top, then every project with its own card. Descriptions, languages, stars and forks come from my real repos. Stars, forks and last push below are live badges, so they stay current on their own.
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:14532d&height=72&section=header&text=agentbench&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=55" alt="agentbench" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:14532d,100:22c55e&height=120&section=header&text=agentbench&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38" alt="agentbench" width="100%" />
+
+<a href="https://github.com/usmanali-hub/agentbench"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2200&pause=900&color=22C55E&center=true&vCenter=true&width=720&lines=Score+agent+runs%2C+catch+drift+before+users+do" alt="agentbench tagline" /></a>
+
+<a href="https://github.com/usmanali-hub/agentbench"><img src="https://github-readme-stats.vercel.app/api/pin/?username=usmanali-hub&repo=agentbench&theme=tokyonight&hide_border=true&show_owner=true" alt="agentbench stats card" /></a>
 
 ### 1. agentbench
 
@@ -66,7 +84,11 @@ Score agent runs, catch drift before users do. Includes ShopperOS, the shopping 
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:14532d&height=72&section=header&text=tensorpass-approval-demo&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=55" alt="tensorpass-approval-demo" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0c4a6e,50:0369a1,100:38bdf8&height=120&section=header&text=tensorpass-approval-demo&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38" alt="tensorpass-approval-demo" width="100%" />
+
+<a href="https://github.com/usmanali-hub/tensorpass-approval-demo"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2200&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Passkey+approval+for+agent+write+actions" alt="tensorpass-approval-demo tagline" /></a>
+
+<a href="https://github.com/usmanali-hub/tensorpass-approval-demo"><img src="https://github-readme-stats.vercel.app/api/pin/?username=usmanali-hub&repo=tensorpass-approval-demo&theme=tokyonight&hide_border=true&show_owner=true" alt="tensorpass-approval-demo stats card" /></a>
 
 ### 2. tensorpass-approval-demo
 
@@ -89,7 +111,11 @@ Passkey approval for agent write actions. Cancel order and change address need a
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:14532d&height=72&section=header&text=llmgateway&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=55" alt="llmgateway" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2e1065,50:6d28d9,100:a78bfa&height=120&section=header&text=llmgateway&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38" alt="llmgateway" width="100%" />
+
+<a href="https://github.com/usmanali-hub/llmgateway"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2200&pause=900&color=A78BFA&center=true&vCenter=true&width=720&lines=Routing%2C+caching%2C+cost+tracking+for+LLM+apps" alt="llmgateway tagline" /></a>
+
+<a href="https://github.com/usmanali-hub/llmgateway"><img src="https://github-readme-stats.vercel.app/api/pin/?username=usmanali-hub&repo=llmgateway&theme=tokyonight&hide_border=true&show_owner=true" alt="llmgateway stats card" /></a>
 
 ### 3. llmgateway
 
@@ -112,7 +138,11 @@ Routing, caching, cost tracking for LLM apps
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:14532d&height=72&section=header&text=qdrantrag&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=55" alt="qdrantrag" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4c0519,50:be123c,100:fb7185&height=120&section=header&text=qdrantrag&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38" alt="qdrantrag" width="100%" />
+
+<a href="https://github.com/usmanali-hub/qdrantrag"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2200&pause=900&color=FB7185&center=true&vCenter=true&width=720&lines=Production+RAG+on+Qdrant+with+latency+numbers" alt="qdrantrag tagline" /></a>
+
+<a href="https://github.com/usmanali-hub/qdrantrag"><img src="https://github-readme-stats.vercel.app/api/pin/?username=usmanali-hub&repo=qdrantrag&theme=tokyonight&hide_border=true&show_owner=true" alt="qdrantrag stats card" /></a>
 
 ### 4. qdrantrag
 
@@ -135,7 +165,11 @@ Production RAG on Qdrant with latency numbers
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:14532d&height=72&section=header&text=guardkit&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=55" alt="guardkit" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:422006,50:a16207,100:facc15&height=120&section=header&text=guardkit&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38" alt="guardkit" width="100%" />
+
+<a href="https://github.com/usmanali-hub/guardkit"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2200&pause=900&color=FACC15&center=true&vCenter=true&width=720&lines=Input+and+output+guardrails+with+test+cases" alt="guardkit tagline" /></a>
+
+<a href="https://github.com/usmanali-hub/guardkit"><img src="https://github-readme-stats.vercel.app/api/pin/?username=usmanali-hub&repo=guardkit&theme=tokyonight&hide_border=true&show_owner=true" alt="guardkit stats card" /></a>
 
 ### 5. guardkit
 
@@ -158,7 +192,11 @@ Input and output guardrails with test cases
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:14532d&height=72&section=header&text=anvil&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=55" alt="anvil" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:431407,50:c2410c,100:f97316&height=120&section=header&text=anvil&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38" alt="anvil" width="100%" />
+
+<a href="https://github.com/usmanali-hub/anvil"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2200&pause=900&color=F97316&center=true&vCenter=true&width=720&lines=A+fast%2C+safe+agent+runtime+in+Rust" alt="anvil tagline" /></a>
+
+<a href="https://github.com/usmanali-hub/anvil"><img src="https://github-readme-stats.vercel.app/api/pin/?username=usmanali-hub&repo=anvil&theme=tokyonight&hide_border=true&show_owner=true" alt="anvil stats card" /></a>
 
 ### 6. anvil
 
@@ -181,7 +219,11 @@ A fast, safe agent runtime in Rust
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:14532d&height=72&section=header&text=verity&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=55" alt="verity" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:042f2e,50:0f766e,100:2dd4bf&height=120&section=header&text=verity&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38" alt="verity" width="100%" />
+
+<a href="https://github.com/usmanali-hub/verity"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2200&pause=900&color=2DD4BF&center=true&vCenter=true&width=720&lines=Verified+code+experiments%2C+proof+carrying" alt="verity tagline" /></a>
+
+<a href="https://github.com/usmanali-hub/verity"><img src="https://github-readme-stats.vercel.app/api/pin/?username=usmanali-hub&repo=verity&theme=tokyonight&hide_border=true&show_owner=true" alt="verity stats card" /></a>
 
 ### 7. verity
 
@@ -204,7 +246,11 @@ Verified code experiments in Rattle, Anthropic's proof-carrying language
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:14532d&height=72&section=header&text=rustagent&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=55" alt="rustagent" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:450a0a,50:b91c1c,100:f87171&height=120&section=header&text=rustagent&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38" alt="rustagent" width="100%" />
+
+<a href="https://github.com/usmanali-hub/rustagent"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2200&pause=900&color=F87171&center=true&vCenter=true&width=720&lines=Small+finished+Rust+tools%2C+tested+and+benchmarked" alt="rustagent tagline" /></a>
+
+<a href="https://github.com/usmanali-hub/rustagent"><img src="https://github-readme-stats.vercel.app/api/pin/?username=usmanali-hub&repo=rustagent&theme=tokyonight&hide_border=true&show_owner=true" alt="rustagent stats card" /></a>
 
 ### 8. rustagent
 
@@ -227,7 +273,11 @@ Small finished Rust projects: tokenizers, parsers, data tools, each tested and b
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:14532d&height=72&section=header&text=triageai&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=55" alt="triageai" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,50:1d4ed8,100:60a5fa&height=120&section=header&text=triageai&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38" alt="triageai" width="100%" />
+
+<a href="https://github.com/usmanali-hub/triageai"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2200&pause=900&color=60A5FA&center=true&vCenter=true&width=720&lines=Support+tickets+routed+with+human+handoff" alt="triageai tagline" /></a>
+
+<a href="https://github.com/usmanali-hub/triageai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=usmanali-hub&repo=triageai&theme=tokyonight&hide_border=true&show_owner=true" alt="triageai stats card" /></a>
 
 ### 9. triageai
 
@@ -250,7 +300,11 @@ Support tickets routed with human handoff
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:14532d&height=72&section=header&text=deepdive&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=55" alt="deepdive" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:022c22,50:047857,100:34d399&height=120&section=header&text=deepdive&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38" alt="deepdive" width="100%" />
+
+<a href="https://github.com/usmanali-hub/deepdive"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2200&pause=900&color=34D399&center=true&vCenter=true&width=720&lines=Research+agent+with+citations+on+every+claim" alt="deepdive tagline" /></a>
+
+<a href="https://github.com/usmanali-hub/deepdive"><img src="https://github-readme-stats.vercel.app/api/pin/?username=usmanali-hub&repo=deepdive&theme=tokyonight&hide_border=true&show_owner=true" alt="deepdive stats card" /></a>
 
 ### 10. deepdive
 
@@ -273,7 +327,11 @@ Research agent with citations on every claim
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:14532d&height=72&section=header&text=voiceagent&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=55" alt="voiceagent" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4a044e,50:a21caf,100:e879f9&height=120&section=header&text=voiceagent&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38" alt="voiceagent" width="100%" />
+
+<a href="https://github.com/usmanali-hub/voiceagent"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2200&pause=900&color=E879F9&center=true&vCenter=true&width=720&lines=Call+agent+with+transcript+scoring" alt="voiceagent tagline" /></a>
+
+<a href="https://github.com/usmanali-hub/voiceagent"><img src="https://github-readme-stats.vercel.app/api/pin/?username=usmanali-hub&repo=voiceagent&theme=tokyonight&hide_border=true&show_owner=true" alt="voiceagent stats card" /></a>
 
 ### 11. voiceagent
 
@@ -296,7 +354,11 @@ Call agent with transcript scoring
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:14532d&height=72&section=header&text=reviewbot&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=55" alt="reviewbot" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:451a03,50:b45309,100:fbbf24&height=120&section=header&text=reviewbot&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38" alt="reviewbot" width="100%" />
+
+<a href="https://github.com/usmanali-hub/reviewbot"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2200&pause=900&color=FBBF24&center=true&vCenter=true&width=720&lines=PR+reviews+with+measured+precision" alt="reviewbot tagline" /></a>
+
+<a href="https://github.com/usmanali-hub/reviewbot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=usmanali-hub&repo=reviewbot&theme=tokyonight&hide_border=true&show_owner=true" alt="reviewbot stats card" /></a>
 
 ### 12. reviewbot
 
@@ -352,6 +414,6 @@ Python for agents, RAG, and ML tests. TypeScript for AgentBench and ShopperOS. R
 
 **[Portfolio](https://usmanali-hub.github.io/Ai-portfolio/) · [LinkedIn](https://www.linkedin.com/in/usman-ali-ai-engineer) · [Email](mailto:work.usmanali@gmail.com)**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22c55e,50:14532d,100:0f172a&height=130&section=footer&animation=fadeIn" alt="" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22c55e,50:14532d,100:0f172a&height=130&section=footer&animation=twinkling" alt="" width="100%" />
 
 </div>
