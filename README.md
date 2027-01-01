@@ -1,409 +1,357 @@
 <div align="center">
 
-  <!-- Header Banner -->
-  <img src="https://raw.githubusercontent.com/usmanali-hub/usmanali-hub/main/assets/banner.svg" width="100%" alt="Usman Ali Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:14532d,100:22c55e&height=240&section=header&text=Usman%20Ali&fontSize=68&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20%7C%20Agents%2C%20RAG%2C%20Evals&descAlignY=56&descSize=22" alt="Usman Ali" width="100%" />
 
-  <!-- Typing SVG Animation -->
-  <a href="https://github.com/usmanali-hub">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Python+Platform+Engineer+%7C+AI+Engineer;Co-Founder+%26+CTO+%40+ReplyPops;Forward+Deployed+Engineer+%40+XEN+Groups;LLM+Systems%2C+RAG+%26+Autonomous+Agents;Building+Scalable+Multi-Agent+Automation+Pipelines" alt="Typing SVG" />
-  </a>
+<a href="https://usmanali-hub.github.io/Ai-portfolio/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2600&pause=900&color=22C55E&center=true&vCenter=true&width=760&lines=I+build+AI+agents+and+test+them+before+release;AgentBench+caught+drift+97.5%25+to+72.5%25+in+CI;ShopperOS+checks+the+real+cart+before+saying+done;Every+project+below+comes+from+my+real+repos;Remote+from+Islamabad%2C+working+US+hours" alt="What I build" /></a>
 
-  <!-- Ambient Moving Neural Particle Field -->
-  <p align="center">
-    <img src="https://raw.githubusercontent.com/usmanali-hub/usmanali-hub/main/assets/ambient_neural_flow.svg" width="100%" alt="Ambient Neural Field" />
-  </p>
+<p>
+  <a href="https://usmanali-hub.github.io/Ai-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit_website-22c55e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/usman-ali-ai-engineer"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:work.usmanali@gmail.com"><img src="https://img.shields.io/badge/Email-work.usmanali%40gmail.com-111827?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-  <p align="center">
-    <b>Python Platform Engineer · AI Engineer · LLM Systems & Automation</b>
-  </p>
-
-  <!-- Interactive Badges Strip -->
-  <p align="center">
-    <a href="https://usmanali-hub.github.io/Ai-portfolio/" target="_blank">
-      <img src="https://img.shields.io/badge/Live%20Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Portfolio" />
-    </a>
-    <a href="https://raw.githubusercontent.com/usmanali-hub/usmanali-hub/main/Resume.pdf" target="_blank">
-      <img src="https://img.shields.io/badge/Resume-Download%20PDF-E11D48?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download Resume" />
-    </a>
-    <a href="https://usmanali-hub.github.io/Ai-portfolio/cv/" target="_blank">
-      <img src="https://img.shields.io/badge/Interactive%20CV-View%20Online-7C3AED?style=for-the-badge&logo=read-the-docs&logoColor=white" alt="Interactive CV" />
-    </a>
-    <a href="https://www.linkedin.com/in/usman-ali-ai-engineer/" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="mailto:work.usmanali@gmail.com">
-      <img src="https://img.shields.io/badge/Gmail-work.usmanali-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    <a href="https://replypops.com" target="_blank">
-      <img src="https://img.shields.io/badge/Co--Founder%20%26%20CTO-ReplyPops-6366F1?style=for-the-badge&logo=rocket&logoColor=white" alt="ReplyPops" />
-    </a>
-    <a href="https://github.com/usmanali-hub">
-      <img src="https://img.shields.io/badge/Contributions-404%20in%20Last%20Year-22C55E?style=for-the-badge&logo=github&logoColor=white" alt="404 Contributions" />
-    </a>
-    <a href="https://komarev.com/ghpvc/?username=usmanali-hub">
-      <img src="https://komarev.com/ghpvc/?username=usmanali-hub&label=PROFILE+VIEWS&style=for-the-badge&color=0284C7" alt="Profile Views" />
-    </a>
-  </p>
+<img src="https://img.shields.io/github/followers/usmanali-hub?style=for-the-badge&color=22c55e&label=Followers" alt="GitHub followers" />
+<img src="https://komarev.com/ghpvc/?username=usmanali-hub&style=for-the-badge&color=14532d&label=Profile+views" alt="Profile views" />
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:0B0F19,50:3B82F6,100:7C3AED&height=40&section=header" width="100%" />
+## Hi, I am Usman Ali
 
-### At a Glance
+I build AI agents, connect them to data and tools, test them, and ship them for real users.
 
-<table>
-  <tr>
-    <td width="64%" valign="top">
-      <p><b>Co-Founder & CTO @ ReplyPops</b> · <b>Forward Deployed Engineer @ XEN Groups</b> · <b>AI Engineer</b></p>
-      <p>Specializing in <b>Python Platform Engineering</b>, <b>LLM Systems & Automation</b>, and <b>Autonomous Multi-Agent Architectures</b> with production MLOps.</p>
-      <ul>
-        <li><b>Location & Status</b>: Islamabad, Pakistan · Open to Remote (Global).</li>
-        <li><b>Startup Impact</b>: Architecting AI development for ReplyPops; designed the core AI automation layer cutting manual workflow steps by over <b>70%</b> across 100+ stress-tested scenarios.</li>
-        <li><b>Forward Deployed Engineering</b>: Shipped production AI automation solutions for 5+ clients at XEN Groups, reducing manual processing time by an average of <b>60%</b> per workflow with 99%+ uptime.</li>
-        <li><b>RAG & Evaluation Engineering</b>: Built a hybrid RAG toolkit with a 50-question evaluation harness (paraphrase recall@3 <b>0.875</b>, failure modes documented); retrieval-only p95 latency <b>7.31 ms</b> at 4,000 chunks, measured in-process.</li>
-        <li><b>Academic Honors</b>: BS in Artificial Intelligence @ HITEC University · <b>Winner, Code Battle 2.0</b> (InnoNerds Hackathon) · <b>Hackathon Winner</b> (HITEC University).</li>
-      </ul>
-    </td>
-    <td width="36%" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/rzashakeri/beautify-github-profile/master/terminal.gif" width="100%" alt="Cyberpunk AI Agent Terminal Animation" />
-    </td>
-  </tr>
-</table>
+My main work is simple: an agent should not say done until the real result is checked.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:0B0F19,50:3B82F6,100:7C3AED&height=40&section=header" width="100%" />
+- Based in Islamabad, Pakistan. I work remote, US hours.
+- Co-Founder and CTO at ReplyPops.
+- BS, Artificial Intelligence — HITEC University
+- Open to remote AI Engineer roles.
 
-### Technical Skills
+## Proof you can check in 30 seconds
+
+| Proof | What it shows |
+|---|---|
+| **AgentBench drift catch** | Quality dropped **97.5% to 72.5%** in CI. The test caught it before release, with failed cases first. |
+| **ShopperOS, inside AgentBench** | Searches, compares, adds to cart, then checks the real cart ID and quantity before saying done. Wrong size, wrong quantity, or failed checkout gets flagged, not hidden. |
+| **TensorPass approval demo** | Write actions need passkey approval. Read actions stay open. A direct write call with no approval token is blocked. |
+| **qdrantrag** | Production RAG on Qdrant with latency numbers. Recall@5 **0.950** on its test set. |
+| **guardkit** | Input and output guardrails with test cases. F1 **0.892** on its test set. |
+
+## Projects
+
+Name and website up top, then every project with its own card. Descriptions, languages, stars and forks come from my real repos. Stars, forks and last push below are live badges, so they stay current on their own.
 
 <div align="center">
 
-| Domain | Technologies & Frameworks |
-| :--- | :--- |
-| **Languages** | `Python` `C++` `SQL` `JavaScript` `PHP` |
-| **AI / Machine Learning** | `LLMs` `Multi-Agent Systems` `RAG` `Prompt Engineering` `PyTorch` `TensorFlow` `Scikit-learn` `Hugging Face Transformers` `LangChain` `NLP` `Computer Vision` `Deep Learning` |
-| **Backend & APIs** | `FastAPI` `REST APIs` `Distributed Systems` `Data Pipelines` `Workflow Automation` `Pydantic` `SQLAlchemy` |
-| **Infrastructure & DevOps** | `Docker` `Kubernetes` `Git` `GitHub Actions (CI/CD)` `n8n Cloud` `Linux / Bash` `Google Workspace` |
-| **Data & Vector Stores** | `Pandas` `NumPy` `Vector Databases (FAISS, Chroma, Pinecone)` `Semantic Search` `Time-Series Analysis` `Statistical Analysis` `Data Visualisation` |
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:14532d&height=72&section=header&text=agentbench&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=55" alt="agentbench" width="100%" />
 
-<br/>
+### 1. agentbench
 
-<!-- Skill Icons Matrix -->
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,fastapi,postgres,docker,kubernetes,githubactions,git,linux,bash,js,php,html,css&theme=dark" alt="Skill Icons" />
-</a>
+Score agent runs, catch drift before users do. Includes ShopperOS, the shopping agent that checks the real cart before saying done.
+
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge" alt="TypeScript" />
+  <img src="https://img.shields.io/github/stars/usmanali-hub/agentbench?style=for-the-badge&color=22c55e&label=Stars" alt="agentbench stars" />
+  <img src="https://img.shields.io/github/forks/usmanali-hub/agentbench?style=for-the-badge&color=14532d&label=Forks" alt="agentbench forks" />
+  <img src="https://img.shields.io/github/last-commit/usmanali-hub/agentbench?style=for-the-badge&color=0f172a&label=Last%20push" alt="agentbench last push" />
+</p>
+
+<p>
+  <a href="https://github.com/usmanali-hub/agentbench"><img src="https://img.shields.io/badge/View_on_GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="View agentbench on GitHub" /></a>
+  <a href="https://usmanali-hub.github.io/agentbench/"><img src="https://img.shields.io/badge/Visit_website-22c55e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit agentbench website" /></a>
+</p>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:0B0F19,50:3B82F6,100:7C3AED&height=40&section=header" width="100%" />
+---
 
-### Enterprise Multi-Agent AI Automations & Orchestration Suite
+<div align="center">
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h4>AI Support Ticket Triage Pipeline</h4>
-      <img src="https://img.shields.io/badge/n8n-Cloud%20Workflow-EA580C?style=flat-square" />
-      <img src="https://img.shields.io/badge/Model-Claude%203.5%20Sonnet-6366F1?style=flat-square" />
-      <p>Multi-agent support operations automation with real-time urgency scoring, customer sentiment classification, automated routing, and urgent Gmail alerting.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>AI Lead Scoring &amp; SDR Routing</h4>
-      <img src="https://img.shields.io/badge/CRM-Automation-blue?style=flat-square" />
-      <img src="https://img.shields.io/badge/Scoring-0--100%20Intent-green?style=flat-square" />
-      <p>Automated lead qualification pipeline evaluating incoming prospect intent on a 0–100 scale, enriching lead profiles, and dispatching directly to sales reps.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>AI Job Candidate Qualifier</h4>
-      <img src="https://img.shields.io/badge/HR%20Tech-Resume%20Parser-purple?style=flat-square" />
-      <img src="https://img.shields.io/badge/Schedule-Daily%20Cron-teal?style=flat-square" />
-      <p>Automated recruitment screening system parsing unstructured candidate resumes, matching technical competencies, and assigning 1–10 role fit scores.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>Citation-Backed FAQ Answer Bot</h4>
-      <img src="https://img.shields.io/badge/RAG-Anti--Hallucination-brightgreen?style=flat-square" />
-      <img src="https://img.shields.io/badge/Fallback-Human%20Escalation-yellow?style=flat-square" />
-      <p>Knowledge retrieval bot with explicit row-level source citations, strict hallucination guardrails, and automated human-in-the-loop escalation.</p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h4>AI Content Repurposing Pipeline</h4>
-      <img src="https://img.shields.io/badge/RSS-Automated%20Ingestion-blue?style=flat-square" />
-      <img src="https://img.shields.io/badge/Omnichannel-LinkedIn%20%7C%20X%20%7C%20Newsletter-orange?style=flat-square" />
-      <p>Autonomous publishing workflow ingesting daily technical RSS feeds and synthesizing formatted LinkedIn posts, tweets, and newsletter blurbs.</p>
-    </td>
-  </tr>
-</table>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:14532d&height=72&section=header&text=tensorpass-approval-demo&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=55" alt="tensorpass-approval-demo" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:0B0F19,50:3B82F6,100:7C3AED&height=40&section=header" width="100%" />
+### 2. tensorpass-approval-demo
 
-### Featured Repositories & Engineering Portfolio
+Passkey approval for agent write actions. Cancel order and change address need approval first.
 
-#### Generative AI & Autonomous Agent Systems
+<p>
+  <img src="https://img.shields.io/badge/Node.js_React-339933?style=for-the-badge" alt="Node.js + React" />
+  <img src="https://img.shields.io/github/stars/usmanali-hub/tensorpass-approval-demo?style=for-the-badge&color=22c55e&label=Stars" alt="tensorpass-approval-demo stars" />
+  <img src="https://img.shields.io/github/forks/usmanali-hub/tensorpass-approval-demo?style=for-the-badge&color=14532d&label=Forks" alt="tensorpass-approval-demo forks" />
+  <img src="https://img.shields.io/github/last-commit/usmanali-hub/tensorpass-approval-demo?style=for-the-badge&color=0f172a&label=Last%20push" alt="tensorpass-approval-demo last push" />
+</p>
 
-<table width="100%">
-  <tr>
-    <td width="33%" valign="top">
-      <h4><a href="https://github.com/usmanali-hub/rag-knowledge-assistant">rag-knowledge-assistant</a></h4>
-      <img src="https://img.shields.io/badge/LangChain-RAG-blue?style=flat-square" />
-      <img src="https://img.shields.io/badge/Eval-Recall%40k%20%7C%20MRR-brightgreen?style=flat-square" />
-      <p><b>Hybrid Retrieval & Evaluation Harness</b></p>
-      <ul>
-        <li>Hybrid sparse (BM25) + dense vector search retrieval pipeline.</li>
-        <li>50-question empirical evaluation with Recall@k, MRR, and bootstrap confidence intervals.</li>
-        <li>Measured comparison of BM25, dense, and hybrid retrieval, with failure modes documented.</li>
-      </ul>
-      <a href="https://github.com/usmanali-hub/rag-knowledge-assistant"><b>Explore Repository →</b></a>
-    </td>
-    <td width="33%" valign="top">
-      <h4><a href="https://github.com/usmanali-hub/python-llm-utils">python-llm-utils</a></h4>
-      <img src="https://img.shields.io/badge/Python-Pydantic-blue?style=flat-square" />
-      <img src="https://img.shields.io/badge/Tooling-Production%20Ready-orange?style=flat-square" />
-      <p><b>Production LLM Infrastructure & Tooling</b></p>
-      <ul>
-        <li>Strictly typed Pydantic message models and dynamic prompt templating engine.</li>
-        <li>Real-time token usage estimation and execution telemetry hooks.</li>
-        <li>Extensible client base architecture backed by comprehensive automated test suites.</li>
-      </ul>
-      <a href="https://github.com/usmanali-hub/python-llm-utils"><b>Explore Repository →</b></a>
-    </td>
-    <td width="33%" valign="top">
-      <h4><a href="https://github.com/usmanali-hub/llm-playground-evals">llm-playground-evals</a></h4>
-      <img src="https://img.shields.io/badge/Evaluation-Benchmarking-purple?style=flat-square" />
-      <img src="https://img.shields.io/badge/LLMs-Prompt%20Testing-green?style=flat-square" />
-      <p><b>Deterministic LLM Evaluation Framework</b></p>
-      <ul>
-        <li>Automated prompt regression testing and output consistency evaluation.</li>
-        <li>Latency profiling, cost-per-call tracking, and structured output assertions.</li>
-        <li>Deterministic offline provider for CI, with Anthropic and OpenAI-compatible API support.</li>
-      </ul>
-      <a href="https://github.com/usmanali-hub/llm-playground-evals"><b>Explore Repository →</b></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
-      <h4><a href="https://github.com/usmanali-hub/ai-agent-toolkit">ai-agent-toolkit</a></h4>
-      <img src="https://img.shields.io/badge/Agents-ReAct%20Loop-blue?style=flat-square" />
-      <img src="https://img.shields.io/badge/Python-From%20Scratch-green?style=flat-square" />
-      <p><b>LLM Agent Loop Built From Scratch</b></p>
-      <ul>
-        <li>ReAct plan/act/observe loop and tool interface in plain Python, no agent framework underneath.</li>
-        <li>Visible mechanics: prompt format, parser, tool dispatch, and failure handling for unknown tools and unparsable replies.</li>
-        <li>Tested end to end, readable in minutes.</li>
-      </ul>
-      <a href="https://github.com/usmanali-hub/ai-agent-toolkit"><b>Explore Repository →</b></a>
-    </td>
-    <td width="33%" valign="top">
-      <h4>What I am building now</h4>
-      <p><b>Production LLM systems with measured quality</b></p>
-      <ul>
-        <li>RAG with real embedding models and larger-corpus evaluation.</li>
-        <li>Agent systems with guardrails, cost ceilings, and regression-gated evals.</li>
-        <li>Client automation that saves measurable time, every week.</li>
-      </ul>
-      <a href="https://usmanali-hub.github.io/Ai-portfolio/"><b>See the portfolio →</b></a>
-    </td>
-    <td width="33%" valign="top">
-      <h4>Work with me</h4>
-      <p><b>Open to remote AI roles</b></p>
-      <ul>
-        <li>Based in Islamabad, Pakistan. I work US hours.</li>
-        <li>AI Engineer, Forward Deployed Engineer, and AI Automation roles.</li>
-        <li>Fastest contact: work.usmanali@gmail.com</li>
-      </ul>
-      <a href="https://www.linkedin.com/in/usman-ali-ai-engineer/"><b>Connect on LinkedIn →</b></a>
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://github.com/usmanali-hub/tensorpass-approval-demo"><img src="https://img.shields.io/badge/View_on_GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="View tensorpass-approval-demo on GitHub" /></a>
+</p>
 
-#### Production Machine Learning & Data Engineering
+</div>
 
-<table width="100%">
-  <tr>
-    <td width="33%" valign="top">
-      <h4><a href="https://github.com/usmanali-hub/ml-end-to-end">ml-end-to-end</a></h4>
-      <img src="https://img.shields.io/badge/Scikit--Learn-ML-blue?style=flat-square" />
-      <img src="https://img.shields.io/badge/Pipeline-End--to--End-green?style=flat-square" />
-      <p><b>Production ML Churn Modeling Lifecycle</b></p>
-      <ul>
-        <li>Schema-validated data loader, reproducible pipeline with clean data cards.</li>
-        <li>Leak-free train/validation/test split with cross-validated baselines.</li>
-        <li>Documented tenure-dependence verification, ROC/AUC curves, and calibration checks.</li>
-      </ul>
-      <a href="https://github.com/usmanali-hub/ml-end-to-end"><b>Explore Repository →</b></a>
-    </td>
-    <td width="33%" valign="top">
-      <h4><a href="https://github.com/usmanali-hub/data-analysis-pipeline">data-analysis-pipeline</a></h4>
-      <img src="https://img.shields.io/badge/Pandas-ETL-yellow?style=flat-square" />
-      <img src="https://img.shields.io/badge/Tests-70%2B%20Passing-brightgreen?style=flat-square" />
-      <p><b>Industrial-Grade Data Cleaning & ETL</b></p>
-      <ul>
-        <li>Modular cleaning, imputation, transformation, and feature engineering modules.</li>
-        <li><b>70+ unit and integration tests</b> with deterministic fixtures and mocks.</li>
-        <li>End-to-end pipeline execution with real weather dataset and automated visualizations.</li>
-      </ul>
-      <a href="https://github.com/usmanali-hub/data-analysis-pipeline"><b>Explore Repository →</b></a>
-    </td>
-    <td width="33%" valign="top">
-      <h4><a href="https://github.com/usmanali-hub/sql-analytics-project">sql-analytics-project</a></h4>
-      <img src="https://img.shields.io/badge/SQL-DuckDB%20%7C%20Postgres-blue?style=flat-square" />
-      <img src="https://img.shields.io/badge/Modeling-CTEs%20%26%20Windows-red?style=flat-square" />
-      <p><b>Advanced SQL & Business Intelligence</b></p>
-      <ul>
-        <li>15 complex business analytical models using recursive CTEs and window functions.</li>
-        <li>Multi-engine validation across SQLite, DuckDB, and PostgreSQL.</li>
-        <li>Each query cross-verified against baseline Python algorithms for mathematical precision.</li>
-      </ul>
-      <a href="https://github.com/usmanali-hub/sql-analytics-project"><b>Explore Repository →</b></a>
-    </td>
-  </tr>
-</table>
+---
 
-#### Quantitative Finance & Macro Intelligence
+<div align="center">
 
-<table width="100%">
-  <tr>
-    <td width="33%" valign="top">
-      <h4><a href="https://github.com/usmanali-hub/Macro-Market-Intelligence">Macro-Market-Intelligence</a></h4>
-      <img src="https://img.shields.io/badge/Associated-XEN%20Groups-blue?style=flat-square" />
-      <img src="https://img.shields.io/badge/FRED-Macro%20Data-teal?style=flat-square" />
-      <p><b>Macroeconomic Regime Shift Intelligence</b></p>
-      <ul>
-        <li>Developed in association with XEN Groups; public U.S. economic indicator analysis.</li>
-        <li>Quantitative identification of regime shifts across rates, inflation, GDP, and yield curve.</li>
-      </ul>
-      <a href="https://github.com/usmanali-hub/Macro-Market-Intelligence"><b>Explore Repository →</b></a>
-    </td>
-    <td width="33%" valign="top">
-      <h4><a href="https://github.com/usmanali-hub/Trading-Risk-Performance">Trading-Risk-Performance</a></h4>
-      <img src="https://img.shields.io/badge/Finance-Risk%20Analytics-red?style=flat-square" />
-      <img src="https://img.shields.io/badge/Metrics-Drawdown%20%7C%20VaR-yellow?style=flat-square" />
-      <p><b>Portfolio Risk & Expectancy Analytics</b></p>
-      <ul>
-        <li>Quantitative analysis of maximum drawdown, recovery factors, expectancy, and tail risk.</li>
-        <li>Strategy performance decomposition across volatile and sideways market regimes.</li>
-      </ul>
-      <a href="https://github.com/usmanali-hub/Trading-Risk-Performance"><b>Explore Repository →</b></a>
-    </td>
-    <td width="33%" valign="top">
-      <h4><a href="https://github.com/usmanali-hub/Customer-Support-Analytics">Customer-Support-Analytics</a></h4>
-      <img src="https://img.shields.io/badge/Analytics-Operations%20KPIs-blue?style=flat-square" />
-      <img src="https://img.shields.io/badge/Domain-SLA%20%26%20CSAT-green?style=flat-square" />
-      <p><b>Support Operations & KPI Analytics</b></p>
-      <ul>
-        <li>Operational ticket analytics: SLA breaches, resolution time, and CSAT scores.</li>
-        <li>Root-cause escalation diagnostics using synthetic and real-world support distributions.</li>
-      </ul>
-      <a href="https://github.com/usmanali-hub/Customer-Support-Analytics"><b>Explore Repository →</b></a>
-    </td>
-  </tr>
-</table>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:14532d&height=72&section=header&text=llmgateway&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=55" alt="llmgateway" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:0B0F19,50:3B82F6,100:7C3AED&height=40&section=header" width="100%" />
+### 3. llmgateway
 
-### Professional Experience
+Routing, caching, cost tracking for LLM apps
 
-```markdown
-├── Co-Founder & CTO — ReplyPops (Sep 2026 – Present; beta QA from May 2026)
-│   ├── Leading AI development for cloud multi-streaming and social automation platform.
-│   ├── Designed & shipped core AI automation layer, cutting manual workflow steps by >70%.
-│   └── Directed pre-launch QA across 100+ test scenarios, resolving 30+ critical edge cases.
-│
-├── Forward Deployed Engineer — XEN Groups (Aug 2024 – Present · Remote)
-│   ├── Delivered production AI automation solutions for 5+ clients, reducing processing time by ~60%.
-│   ├── Built and integrated Python REST APIs across 10+ third-party enterprise platforms.
-│   ├── Engineered multi-step LLM agent pipelines eliminating repetitive operational workflows.
-│   └── Maintained 99%+ uptime across all deployed customer-facing automation services.
-│
-├── Data Analysis & Research Intern — EcoServants® (Aug 2025 – Dec 2025 · Remote, USA)
-│   ├── Queried, cleaned, and managed environmental datasets using SQL.
-│   ├── Developed web-based dashboards (JavaScript, PHP) and proprietary Community Site Report system.
-│   └── Implemented geospatial logic to support field-data mapping and location environmental metrics.
-│
-├── AI Engineer Intern — GlaxIT (Jun 2024 – Sep 2024)
-│   ├── Designed, trained, and optimized ML/deep learning models for production deployments.
-│   ├── Built RAG pipelines, semantic search, and vector database integrations.
-│   └── Deployed containerized AI services with FastAPI, Pytest, and Docker.
-│
-└── Independent AI Research & Engineering (Feb 2022 – May 2026 · Remote)
-    ├── Engineered 10+ end-to-end reproducible AI/ML systems with sub-500ms API inference latency.
-    └── Developed multi-agent orchestration frameworks with structured tool execution and fallback handling.
-```
+<p>
+  <img src="https://img.shields.io/badge/Python-3776ab?style=for-the-badge" alt="Python" />
+  <img src="https://img.shields.io/github/stars/usmanali-hub/llmgateway?style=for-the-badge&color=22c55e&label=Stars" alt="llmgateway stars" />
+  <img src="https://img.shields.io/github/forks/usmanali-hub/llmgateway?style=for-the-badge&color=14532d&label=Forks" alt="llmgateway forks" />
+  <img src="https://img.shields.io/github/last-commit/usmanali-hub/llmgateway?style=for-the-badge&color=0f172a&label=Last%20push" alt="llmgateway last push" />
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:0B0F19,50:3B82F6,100:7C3AED&height=40&section=header" width="100%" />
+<p>
+  <a href="https://github.com/usmanali-hub/llmgateway"><img src="https://img.shields.io/badge/View_on_GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="View llmgateway on GitHub" /></a>
+</p>
 
-### Education & Hackathon Honors
+</div>
 
-- **Bachelor of Science — Artificial Intelligence** · HITEC University (Islamabad, Pakistan)
-- **Winner, Code Battle 2.0** — InnoNerds Hackathon
-- **Hackathon Winner** — HITEC University
-- **Technical Director** — Mega Code War 4.0 (HITEC University)
+---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0:0B0F19,50:3B82F6,100:7C3AED&height=40&section=header" width="100%" />
+<div align="center">
 
-### Licenses & Certifications
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:14532d&height=72&section=header&text=qdrantrag&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=55" alt="qdrantrag" width="100%" />
 
-#### 🤖 Agentic AI & Multi-Agent Systems
-| Certification | Issuing Organization | Verification |
-| :--- | :--- | :--- |
-| **AI Agents Fundamentals** | Hugging Face | [Verify Credential](https://huggingface.co/datasets/agents-course/certificates/resolve/main/certificates/usmanali-hub/2026-11-16.png) |
-| **Introduction to LangGraph - Python** | LangChain Academy | [Verify Credential](https://academy.langchain.com/certificates/yvod8q0con) |
-| **Introduction to Agentic AI on AWS** | Amazon Web Services (AWS) | [Verify Credential](https://www.linkedin.com/in/usman-ali-ai-engineer/overlay/Certifications/1508860802/treasury/?profileId=ACoAAGDbKSIBRPt8lFdoLA1zEMCtoDg-xx6R6BI) |
-| **Building applications with GitHub Copilot agent mode** | Microsoft | [Verify Credential](https://learn.microsoft.com/api/achievements/share/en-us/UsmanAli-1593/49BG6LZK?sharingId=1790FCD9E1044140) |
-| **Generative AI and agents in Azure** | Microsoft | [Verify Credential](https://learn.microsoft.com/api/achievements/share/en-us/UsmanAli-1593/973Y8QSU?sharingId=1790FCD9E1044140) |
+### 4. qdrantrag
 
-#### 💻 Microsoft Copilot & Engineering Suite
-| Certification | Issuing Organization | Verification |
-| :--- | :--- | :--- |
-| **GitHub Copilot Fundamentals Part 1 of 2** | Microsoft | [Verify Credential](https://learn.microsoft.com/api/achievements/share/en-us/UsmanAli-1593/YKAEE2CR?sharingId=1790FCD9E1044140) |
-| **GitHub Copilot Fundamentals Part 2 of 2** | Microsoft | [Verify Credential](https://learn.microsoft.com/api/achievements/share/en-us/UsmanAli-1593/QGPS522E?sharingId=1790FCD9E1044140) |
-| **Using GitHub Copilot with JavaScript** | Microsoft | [Verify Credential](https://learn.microsoft.com/api/achievements/share/en-us/UsmanAli-1593/UZHRAT43?sharingId=1790FCD9E1044140) |
-| **Developer use cases for AI with GitHub Copilot** | Microsoft | [Verify Credential](https://learn.microsoft.com/api/achievements/share/en-us/UsmanAli-1593/E645S2BP?sharingId=1790FCD9E1044140) |
-| **Management and customization considerations with GitHub Copilot** | Microsoft | [Verify Credential](https://learn.microsoft.com/api/achievements/share/en-us/UsmanAli-1593/973YXKSU?sharingId=1790FCD9E1044140) |
-| **GitHub Copilot Across Environments: IDE, Chat, CLI & App** | Microsoft | [Verify Credential](https://learn.microsoft.com/api/achievements/share/en-us/UsmanAli-1593/8MNZ746W?sharingId=1790FCD9E1044140) |
-| **Using advanced GitHub Copilot features** | Microsoft | [Verify Credential](https://learn.microsoft.com/api/achievements/share/en-us/UsmanAli-1593/NEXV2MPF?sharingId=1790FCD9E1044140) |
-| **Introduction to Copilot Spaces** | Microsoft | [Verify Credential](https://learn.microsoft.com/api/achievements/share/en-us/UsmanAli-1593/ZTVBKE52?sharingId=1790FCD9E1044140) |
-| **Introduction to prompt engineering with GitHub Copilot** | Microsoft | [Verify Credential](https://learn.microsoft.com/api/achievements/share/en-us/UsmanAli-1593/FPYM23SX?sharingId=1790FCD9E1044140) |
-| **Introduction to GitHub Copilot** | Microsoft | [Verify Credential](https://learn.microsoft.com/api/achievements/share/en-us/UsmanAli-1593/8MNZAKSW?sharingId=1790FCD9E1044140) |
-| **Responsible AI with GitHub Copilot** | Microsoft | [Verify Credential](https://learn.microsoft.com/api/achievements/share/en-us/UsmanAli-1593/UZHRXYA3?sharingId=1790FCD9E1044140) |
-| **Introduction to Git** | Microsoft | [Verify Credential](https://learn.microsoft.com/api/achievements/share/en-us/UsmanAli-1593/328AA2NH?sharingId=1790FCD9E1044140) |
+Production RAG on Qdrant with latency numbers
 
-#### ☁️ Azure Cognitive Services & Foundry
-| Certification | Issuing Organization | Verification |
-| :--- | :--- | :--- |
-| **Develop a generative AI chat app with Microsoft Foundry** | Microsoft | [Verify Credential](https://learn.microsoft.com/api/achievements/share/en-us/UsmanAli-1593/ZTVBE492?sharingId=1790FCD9E1044140) |
-| **Get started with voice agents in Microsoft Foundry** | Microsoft | [Verify Credential](https://learn.microsoft.com/api/achievements/share/en-us/UsmanAli-1593/B3JCLHAD?sharingId=1790FCD9E1044140) |
-| **Get started with Microsoft Foundry IQ** | Microsoft | [Verify Credential](https://learn.microsoft.com/api/achievements/share/en-us/UsmanAli-1593/973YNXVU?sharingId=1790FCD9E1044140) |
-| **Get started with AI applications and agents on Azure** | Microsoft | [Verify Credential](https://learn.microsoft.com/api/achievements/share/en-us/UsmanAli-1593/HVW7YMT8?sharingId=1790FCD9E1044140) |
-| **Get started with AI-powered information extraction in Azure** | Microsoft | [Verify Credential](https://learn.microsoft.com/api/achievements/share/en-us/UsmanAli-1593/63J2Y5M9?sharingId=1790FCD9E1044140) |
-| **Get started with computer vision in Azure** | Microsoft | [Verify Credential](https://learn.microsoft.com/api/achievements/share/en-us/UsmanAli-1593/ZTVBYW72?sharingId=1790FCD9E1044140) |
-| **Get started with speech in Azure** | Microsoft | [Verify Credential](https://learn.microsoft.com/api/achievements/share/en-us/UsmanAli-1593/328AG3EH?sharingId=1790FCD9E1044140) |
-| **Get started with text analysis in Azure** | Microsoft | [Verify Credential](https://learn.microsoft.com/api/achievements/share/en-us/UsmanAli-1593/29KZY54M?sharingId=1790FCD9E1044140) |
+<p>
+  <img src="https://img.shields.io/badge/Python-3776ab?style=for-the-badge" alt="Python" />
+  <img src="https://img.shields.io/github/stars/usmanali-hub/qdrantrag?style=for-the-badge&color=22c55e&label=Stars" alt="qdrantrag stars" />
+  <img src="https://img.shields.io/github/forks/usmanali-hub/qdrantrag?style=for-the-badge&color=14532d&label=Forks" alt="qdrantrag forks" />
+  <img src="https://img.shields.io/github/last-commit/usmanali-hub/qdrantrag?style=for-the-badge&color=0f172a&label=Last%20push" alt="qdrantrag last push" />
+</p>
 
-#### 🧠 Deep Learning & Machine Learning
-| Certification | Issuing Organization | Verification |
-| :--- | :--- | :--- |
-| **AI Fundamentals: Foundations for Understanding AI** | IBM | [Verify Credential](https://www.credly.com/badges/578872e8-b716-419f-be21-50e501a3cfdf/public_url) |
-| **Intro to Deep Learning** | Kaggle | [Verify Credential](https://www.kaggle.com/learn/certification/usmanali110/intro-to-deep-learning) |
-| **Intermediate Machine Learning** | Kaggle | [Verify Credential](https://www.kaggle.com/learn/certification/usmanali110/intermediate-machine-learning) |
-| **Intro to Machine Learning** | Kaggle | [Verify Credential](https://www.kaggle.com/learn/certification/usmanali110/intro-to-machine-learning) |
-| **Google Advanced Data Analytics Capstone** | Google | [Verify Credential](https://www.coursera.org/account/accomplishments/verify/M8F1QAWXUXA5) |
-| **The Nuts and Bolts of Machine Learning** | Google | [Verify Credential](https://www.coursera.org/account/accomplishments/verify/D1E9S2E6N6V0) |
+<p>
+  <a href="https://github.com/usmanali-hub/qdrantrag"><img src="https://img.shields.io/badge/View_on_GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="View qdrantrag on GitHub" /></a>
+</p>
 
-#### 🎯 Prompt Engineering & GenAI Foundations
-| Certification | Issuing Organization | Verification |
-| :--- | :--- | :--- |
-| **Introduction to AI** | Google | [Verify Credential](https://www.coursera.org/account/accomplishments/verify/6T0TBFYCY3I3) |
-| **Stay Ahead of the AI Curve** | Google | [Verify Credential](https://www.coursera.org/account/accomplishments/verify/93855W4DQL39) |
-| **Maximize Productivity With AI Tools** | Google | [Verify Credential](https://www.coursera.org/account/accomplishments/verify/65G5O4U96Y24) |
-| **Use AI Responsibly** | Google | [Verify Credential](https://www.coursera.org/account/accomplishments/verify/9H0312EBRRXR) |
-| **Discover the Art of Prompting** | Google | [Verify Credential](https://www.coursera.org/account/accomplishments/verify/1N8EAKV78J1A) |
-| **Start Writing Prompts like a Pro** | Coursera | [Verify Credential](https://www.coursera.org/account/accomplishments/verify/1R6G44A2DF5C) |
-| **Foundations of Project Management** | Coursera | [Verify Credential](https://www.coursera.org/account/accomplishments/verify/914Z0O78R73F) |
+</div>
 
-#### 📈 Quantitative Evaluation & Risk
-| Certification | Issuing Organization | Verification |
-| :--- | :--- | :--- |
-| **Certificate of Completion — Evaluation** | Instant Funding | [Verify Credential](https://instantfunding.com) |
-| **Certificate of Completion — Evaluation** | Maven Trading | [Verify Credential](https://maventrading.com) |
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:14532d&height=72&section=header&text=guardkit&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=55" alt="guardkit" width="100%" />
+
+### 5. guardkit
+
+Input and output guardrails with test cases
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776ab?style=for-the-badge" alt="Python" />
+  <img src="https://img.shields.io/github/stars/usmanali-hub/guardkit?style=for-the-badge&color=22c55e&label=Stars" alt="guardkit stars" />
+  <img src="https://img.shields.io/github/forks/usmanali-hub/guardkit?style=for-the-badge&color=14532d&label=Forks" alt="guardkit forks" />
+  <img src="https://img.shields.io/github/last-commit/usmanali-hub/guardkit?style=for-the-badge&color=0f172a&label=Last%20push" alt="guardkit last push" />
+</p>
+
+<p>
+  <a href="https://github.com/usmanali-hub/guardkit"><img src="https://img.shields.io/badge/View_on_GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="View guardkit on GitHub" /></a>
+</p>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:14532d&height=72&section=header&text=anvil&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=55" alt="anvil" width="100%" />
+
+### 6. anvil
+
+A fast, safe agent runtime in Rust
+
+<p>
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge" alt="Rust" />
+  <img src="https://img.shields.io/github/stars/usmanali-hub/anvil?style=for-the-badge&color=22c55e&label=Stars" alt="anvil stars" />
+  <img src="https://img.shields.io/github/forks/usmanali-hub/anvil?style=for-the-badge&color=14532d&label=Forks" alt="anvil forks" />
+  <img src="https://img.shields.io/github/last-commit/usmanali-hub/anvil?style=for-the-badge&color=0f172a&label=Last%20push" alt="anvil last push" />
+</p>
+
+<p>
+  <a href="https://github.com/usmanali-hub/anvil"><img src="https://img.shields.io/badge/View_on_GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="View anvil on GitHub" /></a>
+</p>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:14532d&height=72&section=header&text=verity&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=55" alt="verity" width="100%" />
+
+### 7. verity
+
+Verified code experiments in Rattle, Anthropic's proof-carrying language
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776ab?style=for-the-badge" alt="Python" />
+  <img src="https://img.shields.io/github/stars/usmanali-hub/verity?style=for-the-badge&color=22c55e&label=Stars" alt="verity stars" />
+  <img src="https://img.shields.io/github/forks/usmanali-hub/verity?style=for-the-badge&color=14532d&label=Forks" alt="verity forks" />
+  <img src="https://img.shields.io/github/last-commit/usmanali-hub/verity?style=for-the-badge&color=0f172a&label=Last%20push" alt="verity last push" />
+</p>
+
+<p>
+  <a href="https://github.com/usmanali-hub/verity"><img src="https://img.shields.io/badge/View_on_GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="View verity on GitHub" /></a>
+</p>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:14532d&height=72&section=header&text=rustagent&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=55" alt="rustagent" width="100%" />
+
+### 8. rustagent
+
+Small finished Rust projects: tokenizers, parsers, data tools, each tested and benchmarked
+
+<p>
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge" alt="Rust" />
+  <img src="https://img.shields.io/github/stars/usmanali-hub/rustagent?style=for-the-badge&color=22c55e&label=Stars" alt="rustagent stars" />
+  <img src="https://img.shields.io/github/forks/usmanali-hub/rustagent?style=for-the-badge&color=14532d&label=Forks" alt="rustagent forks" />
+  <img src="https://img.shields.io/github/last-commit/usmanali-hub/rustagent?style=for-the-badge&color=0f172a&label=Last%20push" alt="rustagent last push" />
+</p>
+
+<p>
+  <a href="https://github.com/usmanali-hub/rustagent"><img src="https://img.shields.io/badge/View_on_GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="View rustagent on GitHub" /></a>
+</p>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:14532d&height=72&section=header&text=triageai&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=55" alt="triageai" width="100%" />
+
+### 9. triageai
+
+Support tickets routed with human handoff
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776ab?style=for-the-badge" alt="Python" />
+  <img src="https://img.shields.io/github/stars/usmanali-hub/triageai?style=for-the-badge&color=22c55e&label=Stars" alt="triageai stars" />
+  <img src="https://img.shields.io/github/forks/usmanali-hub/triageai?style=for-the-badge&color=14532d&label=Forks" alt="triageai forks" />
+  <img src="https://img.shields.io/github/last-commit/usmanali-hub/triageai?style=for-the-badge&color=0f172a&label=Last%20push" alt="triageai last push" />
+</p>
+
+<p>
+  <a href="https://github.com/usmanali-hub/triageai"><img src="https://img.shields.io/badge/View_on_GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="View triageai on GitHub" /></a>
+</p>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:14532d&height=72&section=header&text=deepdive&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=55" alt="deepdive" width="100%" />
+
+### 10. deepdive
+
+Research agent with citations on every claim
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776ab?style=for-the-badge" alt="Python" />
+  <img src="https://img.shields.io/github/stars/usmanali-hub/deepdive?style=for-the-badge&color=22c55e&label=Stars" alt="deepdive stars" />
+  <img src="https://img.shields.io/github/forks/usmanali-hub/deepdive?style=for-the-badge&color=14532d&label=Forks" alt="deepdive forks" />
+  <img src="https://img.shields.io/github/last-commit/usmanali-hub/deepdive?style=for-the-badge&color=0f172a&label=Last%20push" alt="deepdive last push" />
+</p>
+
+<p>
+  <a href="https://github.com/usmanali-hub/deepdive"><img src="https://img.shields.io/badge/View_on_GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="View deepdive on GitHub" /></a>
+</p>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:14532d&height=72&section=header&text=voiceagent&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=55" alt="voiceagent" width="100%" />
+
+### 11. voiceagent
+
+Call agent with transcript scoring
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776ab?style=for-the-badge" alt="Python" />
+  <img src="https://img.shields.io/github/stars/usmanali-hub/voiceagent?style=for-the-badge&color=22c55e&label=Stars" alt="voiceagent stars" />
+  <img src="https://img.shields.io/github/forks/usmanali-hub/voiceagent?style=for-the-badge&color=14532d&label=Forks" alt="voiceagent forks" />
+  <img src="https://img.shields.io/github/last-commit/usmanali-hub/voiceagent?style=for-the-badge&color=0f172a&label=Last%20push" alt="voiceagent last push" />
+</p>
+
+<p>
+  <a href="https://github.com/usmanali-hub/voiceagent"><img src="https://img.shields.io/badge/View_on_GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="View voiceagent on GitHub" /></a>
+</p>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:14532d&height=72&section=header&text=reviewbot&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=55" alt="reviewbot" width="100%" />
+
+### 12. reviewbot
+
+PR reviews with measured precision
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776ab?style=for-the-badge" alt="Python" />
+  <img src="https://img.shields.io/github/stars/usmanali-hub/reviewbot?style=for-the-badge&color=22c55e&label=Stars" alt="reviewbot stars" />
+  <img src="https://img.shields.io/github/forks/usmanali-hub/reviewbot?style=for-the-badge&color=14532d&label=Forks" alt="reviewbot forks" />
+  <img src="https://img.shields.io/github/last-commit/usmanali-hub/reviewbot?style=for-the-badge&color=0f172a&label=Last%20push" alt="reviewbot last push" />
+</p>
+
+<p>
+  <a href="https://github.com/usmanali-hub/reviewbot"><img src="https://img.shields.io/badge/View_on_GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="View reviewbot on GitHub" /></a>
+</p>
+
+</div>
+
+---
+
+## More work
+
+- **[polyrag](https://github.com/usmanali-hub/polyrag)** - Urdu, Hindi, English retrieval in one system.
+- **[judgecal](https://github.com/usmanali-hub/judgecal)** - LLM judge calibrated against human scores.
+- **[embedbench](https://github.com/usmanali-hub/embedbench)** - Real embeddings vs baselines, same test set.
+- **[mcpkit](https://github.com/usmanali-hub/mcpkit)** - MCP servers with real tools and tests.
+
+## Tools I use in real work
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776ab?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Qdrant-dc244c?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant" />
+  <img src="https://img.shields.io/badge/Playwright-2ead33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169e1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Docker-2496ed?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+</p>
+
+Python for agents, RAG, and ML tests. TypeScript for AgentBench and ShopperOS. Rust for anvil and rustagent. Qdrant for vector search. Playwright for browser agents and cart checks.
+
+## How I work
+
+1. Build the smallest real version.
+2. Write scored tests before release.
+3. Show failed cases first, not only the good score.
+4. Check the real result, then say done.
+
+<div align="center">
+
+<a href="https://usmanali-hub.github.io/Ai-portfolio/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=1000&color=22C55E&center=true&vCenter=true&width=640&lines=Check+the+proof%2C+then+talk+to+me;Failed+cases+first%2C+not+only+the+good+score" alt="Check the proof" /></a>
+
+**[Portfolio](https://usmanali-hub.github.io/Ai-portfolio/) · [LinkedIn](https://www.linkedin.com/in/usman-ali-ai-engineer) · [Email](mailto:work.usmanali@gmail.com)**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22c55e,50:14532d,100:0f172a&height=130&section=footer&animation=fadeIn" alt="" width="100%" />
+
+</div>
