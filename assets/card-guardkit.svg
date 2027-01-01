@@ -1,60 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="guardkit">
-  <defs>
-    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#422006"><animate attributeName="stop-color" values="#422006;#a16207;#422006" dur="8s" repeatCount="indefinite"/></stop>
-      <stop offset="55%" stop-color="#a16207"><animate attributeName="stop-color" values="#a16207;#facc15;#a16207" dur="8s" repeatCount="indefinite"/></stop>
-      <stop offset="100%" stop-color="#facc15"><animate attributeName="stop-color" values="#facc15;#422006;#facc15" dur="8s" repeatCount="indefinite"/></stop>
-    </linearGradient>
-    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#facc15" stop-opacity="0.55"/><stop offset="100%" stop-color="#facc15" stop-opacity="0"/>
-    </radialGradient>
-    <clipPath id="clip"><rect width="1200" height="190" rx="18"/></clipPath>
-  </defs>
-  <g clip-path="url(#clip)">
-    <rect width="1200" height="190" fill="url(#g)"/>
-    <circle cx="1080" cy="30" r="190" fill="url(#glow)"><animate attributeName="r" values="150;215;150" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.6;1;0.6" dur="5s" repeatCount="indefinite"/></circle>
-    <circle cx="90" cy="175" r="150" fill="url(#glow)"><animate attributeName="r" values="120;175;120" dur="6s" repeatCount="indefinite"/></circle>
-    <circle cx="305" cy="163" r="2" fill="#ffffff"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.2s" begin="-0.0s" repeatCount="indefinite"/><animate attributeName="cy" values="163;153;163" dur="3.2s" begin="-0.0s" repeatCount="indefinite"/></circle>
-<circle cx="478" cy="56" r="3" fill="#ffffff"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.7s" begin="-0.37s" repeatCount="indefinite"/><animate attributeName="cy" values="56;46;56" dur="3.7s" begin="-0.37s" repeatCount="indefinite"/></circle>
-<circle cx="651" cy="103" r="4" fill="#ffffff"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.2s" begin="-0.74s" repeatCount="indefinite"/><animate attributeName="cy" values="103;93;103" dur="4.2s" begin="-0.74s" repeatCount="indefinite"/></circle>
-<circle cx="824" cy="150" r="2" fill="#ffffff"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.7s" begin="-1.1099999999999999s" repeatCount="indefinite"/><animate attributeName="cy" values="150;140;150" dur="4.7s" begin="-1.1099999999999999s" repeatCount="indefinite"/></circle>
-<circle cx="997" cy="43" r="3" fill="#ffffff"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="4.2s" begin="-1.48s" repeatCount="indefinite"/><animate attributeName="cy" values="43;33;43" dur="5.2s" begin="-1.48s" repeatCount="indefinite"/></circle>
-<circle cx="1170" cy="90" r="4" fill="#ffffff"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.2s" begin="-1.85s" repeatCount="indefinite"/><animate attributeName="cy" values="90;80;90" dur="3.2s" begin="-1.85s" repeatCount="indefinite"/></circle>
-<circle cx="143" cy="137" r="2" fill="#ffffff"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.7s" begin="-2.2199999999999998s" repeatCount="indefinite"/><animate attributeName="cy" values="137;127;137" dur="3.7s" begin="-2.2199999999999998s" repeatCount="indefinite"/></circle>
-<circle cx="316" cy="30" r="3" fill="#ffffff"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.2s" begin="-2.59s" repeatCount="indefinite"/><animate attributeName="cy" values="30;20;30" dur="4.2s" begin="-2.59s" repeatCount="indefinite"/></circle>
-<circle cx="489" cy="77" r="4" fill="#ffffff"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.7s" begin="-2.96s" repeatCount="indefinite"/><animate attributeName="cy" values="77;67;77" dur="4.7s" begin="-2.96s" repeatCount="indefinite"/></circle>
-<circle cx="662" cy="124" r="2" fill="#ffffff"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="4.2s" begin="-3.33s" repeatCount="indefinite"/><animate attributeName="cy" values="124;114;124" dur="5.2s" begin="-3.33s" repeatCount="indefinite"/></circle>
-<circle cx="835" cy="171" r="3" fill="#ffffff"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.2s" begin="-3.7s" repeatCount="indefinite"/><animate attributeName="cy" values="171;161;171" dur="3.2s" begin="-3.7s" repeatCount="indefinite"/></circle>
-<circle cx="1008" cy="64" r="4" fill="#ffffff"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="2.7s" begin="-4.07s" repeatCount="indefinite"/><animate attributeName="cy" values="64;54;64" dur="3.7s" begin="-4.07s" repeatCount="indefinite"/></circle>
-<circle cx="1181" cy="111" r="2" fill="#ffffff"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.2s" begin="-4.4399999999999995s" repeatCount="indefinite"/><animate attributeName="cy" values="111;101;111" dur="4.2s" begin="-4.4399999999999995s" repeatCount="indefinite"/></circle>
-<circle cx="154" cy="158" r="3" fill="#ffffff"><animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.7s" begin="-4.81s" repeatCount="indefinite"/><animate attributeName="cy" values="158;148;158" dur="4.7s" begin="-4.81s" repeatCount="indefinite"/></circle>
-    
-  <path d="M-600 138 Q -450 110 -300 138 T 0 138 T 300 138 T 600 138 T 900 138 T 1200 138 T 1500 138 T 1800 138 V 400 H -600 Z" fill="#000000" opacity="0.22">
-    <animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="7s" repeatCount="indefinite"/>
-  </path>
-  <path d="M-600 138 Q -450 110 -300 138 T 0 138 T 300 138 T 600 138 T 900 138 T 1200 138 T 1500 138 T 1800 138 V 400 H -600 Z" fill="#000000" opacity="0.132">
-    <animateTransform attributeName="transform" type="translate" from="-600 12" to="0 12" dur="11s" repeatCount="indefinite"/>
-  </path>
-    
-  <path d="M-600 152 Q -450 124 -300 152 T 0 152 T 300 152 T 600 152 T 900 152 T 1200 152 T 1500 152 T 1800 152 V 400 H -600 Z" fill="#ffffff" opacity="0.13">
-    <animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="7s" repeatCount="indefinite"/>
-  </path>
-  <path d="M-600 152 Q -450 124 -300 152 T 0 152 T 300 152 T 600 152 T 900 152 T 1200 152 T 1500 152 T 1800 152 V 400 H -600 Z" fill="#ffffff" opacity="0.078">
-    <animateTransform attributeName="transform" type="translate" from="-600 12" to="0 12" dur="11s" repeatCount="indefinite"/>
-  </path>
-    <rect x="0" y="0" width="1200" height="190" fill="none" stroke="#facc15" stroke-width="3" rx="18"><animate attributeName="stroke-opacity" values="0.35;1;0.35" dur="3.5s" repeatCount="indefinite"/></rect>
-    <text x="600" y="82" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="800" fill="#ffffff">guardkit</text>
-    <text x="600" y="122" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="23" fill="#ffffff" opacity="0.94">Input and output guardrails with test cases</text>
-    <g font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">
-      <rect x="48" y="28" width="110" height="34" rx="17" fill="#000000" opacity="0.38"/>
-      <text x="103" y="51" text-anchor="middle" fill="#ffffff">Python</text>
-    </g>
-    <rect x="1050" y="110" width="9" height="18" rx="4" fill="#ffffff" opacity="0.9"><animate attributeName="height" values="18;9;28;18" dur="1.4s" repeatCount="indefinite"/><animate attributeName="y" values="110;119;100;110" dur="1.4s" repeatCount="indefinite"/></rect>
-<rect x="1066" y="94" width="9" height="34" rx="4" fill="#ffffff" opacity="0.9"><animate attributeName="height" values="34;17;44;34" dur="1.5699999999999998s" repeatCount="indefinite"/><animate attributeName="y" values="94;111;84;94" dur="1.5699999999999998s" repeatCount="indefinite"/></rect>
-<rect x="1082" y="104" width="9" height="24" rx="4" fill="#ffffff" opacity="0.9"><animate attributeName="height" values="24;12;34;24" dur="1.74s" repeatCount="indefinite"/><animate attributeName="y" values="104;116;94;104" dur="1.74s" repeatCount="indefinite"/></rect>
-<rect x="1098" y="86" width="9" height="42" rx="4" fill="#ffffff" opacity="0.9"><animate attributeName="height" values="42;21;52;42" dur="1.91s" repeatCount="indefinite"/><animate attributeName="y" values="86;107;76;86" dur="1.91s" repeatCount="indefinite"/></rect>
-<rect x="1114" y="100" width="9" height="28" rx="4" fill="#ffffff" opacity="0.9"><animate attributeName="height" values="28;14;38;28" dur="2.08s" repeatCount="indefinite"/><animate attributeName="y" values="100;114;90;100" dur="2.08s" repeatCount="indefinite"/></rect>
-<rect x="1130" y="90" width="9" height="38" rx="4" fill="#ffffff" opacity="0.9"><animate attributeName="height" values="38;19;48;38" dur="2.25s" repeatCount="indefinite"/><animate attributeName="y" values="90;109;80;90" dur="2.25s" repeatCount="indefinite"/></rect>
-<rect x="1146" y="108" width="9" height="20" rx="4" fill="#ffffff" opacity="0.9"><animate attributeName="height" values="20;10;30;20" dur="2.42s" repeatCount="indefinite"/><animate attributeName="y" values="108;118;98;108" dur="2.42s" repeatCount="indefinite"/></rect>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="guardkit">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#713f12"><animate attributeName="stop-color" values="#713f12;#111827;#713f12" dur="6s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#111827"><animate attributeName="stop-color" values="#111827;#713f12;#111827" dur="6s" repeatCount="indefinite"/></stop></linearGradient>
+<clipPath id="clip"><rect width="1200" height="280" rx="24"/></clipPath></defs>
+<g clip-path="url(#clip)"><rect width="1200" height="280" fill="url(#g)"/>
+<circle cx="1120" cy="20" r="170" fill="#ffffff" opacity="0.08"><animate attributeName="r" values="140;190;140" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="40" cy="280" r="150" fill="#000000" opacity="0.18"><animate attributeName="r" values="120;170;120" dur="6s" repeatCount="indefinite"/></circle>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#fff">
+<rect x="42" y="34" width="94" height="34" rx="17" fill="#000" opacity="0.35"/>
+<text x="62" y="57" font-size="17" font-weight="700">Python</text>
+<text x="42" y="122" font-size="52" font-weight="800">guardkit</text>
+<text x="42" y="162" font-size="23" opacity="0.92">Input and output guardrails</text>
+<rect x="42" y="190" width="136" height="42" rx="10" fill="#fff"/>
+<text x="62" y="218" font-size="20" font-weight="800" fill="#0f172a">F1 0.892</text>
+<text x="42" y="258" font-size="16" opacity="0.75">live animation of the real work  •  click to open repo</text>
+</g><rect x="700" y="35" width="450" height="210" rx="18" fill="#020617" opacity="0.55" stroke="#fff" stroke-opacity="0.25"/>
+<g><circle r="13" fill="#f87171"><animateMotion dur="3.2s" repeatCount="indefinite" path="M735,80 L900,125 L760,55 L735,80"/></circle><text x="735" y="62" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#fecaca" text-anchor="middle" >bad input</text></g>
+<g><circle r="11" fill="#fb923c"><animateMotion dur="3.8s" repeatCount="indefinite" path="M735,205 L900,160 L770,230 L735,205"/></circle><text x="750" y="235" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#fed7aa" text-anchor="middle" >injection</text></g>
+<path d="M925,45 L1015,78 V145 C1015,200 975,228 925,242 C875,228 835,200 835,145 V78 Z" fill="#22c55e" opacity="0.92"><animate attributeName="opacity" values="0.75;1;0.75" dur="2s" repeatCount="indefinite"/></path>
+<path d="M885,142 L915,172 L972,105" fill="none" stroke="#052e16" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="140" stroke-dashoffset="140"><animate attributeName="stroke-dashoffset" values="140;0;0;140" keyTimes="0;0.4;0.85;1" dur="4s" repeatCount="indefinite"/></path>
+<g><circle r="10" fill="#4ade80"><animateMotion dur="4s" repeatCount="indefinite" path="M1025,140 L1115,140"/></circle><text x="1075" y="120" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#bbf7d0" text-anchor="middle" >safe out</text></g><text x="925" y="262" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" fill="#e2e8f0" text-anchor="middle" >block bad in, check safe out</text></g>
+<rect x="2" y="2" width="1196" height="276" rx="24" fill="none" stroke="#fff" stroke-opacity="0.35" stroke-width="3"><animate attributeName="stroke-opacity" values="0.15;0.6;0.15" dur="3s" repeatCount="indefinite"/></rect>
 </svg>
