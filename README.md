@@ -56,11 +56,11 @@ Every project gets its own animated card. The animation shows what the repo actu
 <tr><td width="50%" valign="top"><a href="https://github.com/usmanali-hub/anvil"><img src="assets/card-anvil.svg" alt="anvil" width="100%" /></a></td><td width="50%" valign="top"><a href="https://github.com/usmanali-hub/verity"><img src="assets/card-verity.svg" alt="verity" width="100%" /></a></td></tr>
 <tr><td width="50%" valign="top"><a href="https://github.com/usmanali-hub/rustagent"><img src="assets/card-rustagent.svg" alt="rustagent" width="100%" /></a></td><td width="50%" valign="top"><a href="https://github.com/usmanali-hub/triageai"><img src="assets/card-triageai.svg" alt="triageai" width="100%" /></a></td></tr>
 <tr><td width="50%" valign="top"><a href="https://github.com/usmanali-hub/deepdive"><img src="assets/card-deepdive.svg" alt="deepdive" width="100%" /></a></td><td width="50%" valign="top"><a href="https://github.com/usmanali-hub/voiceagent"><img src="assets/card-voiceagent.svg" alt="voiceagent" width="100%" /></a></td></tr>
-<tr><td width="50%" valign="top"><a href="https://github.com/usmanali-hub/reviewbot"><img src="assets/card-reviewbot.svg" alt="reviewbot" width="100%" /></a></td><td width="50%"></td></tr>
 </table>
 
 ## More work
 
+- **[reviewbot](https://github.com/usmanali-hub/reviewbot)** - PR diff reviews with comments, precision and recall measured. F1 0.861, 82 tests.
 - **[polyrag](https://github.com/usmanali-hub/polyrag)** - Urdu, Hindi, English retrieval in one system.
 - **[judgecal](https://github.com/usmanali-hub/judgecal)** - LLM judge calibrated against human scores.
 - **[embedbench](https://github.com/usmanali-hub/embedbench)** - Real embeddings vs baselines, same test set.
